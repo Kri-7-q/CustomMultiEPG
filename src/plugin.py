@@ -1,11 +1,11 @@
 from Plugins.Plugin import PluginDescriptor
-from GraphMultiEpg import GraphMultiEPG
 from Screens.ChannelSelection import BouquetSelector, SilentBouquetSelector
 from Screens.InfoBar import InfoBar
 from enigma import eServiceCenter, eServiceReference
 from ServiceReference import ServiceReference
 from Components.config import config
 from skin import loadSkin
+import CustomMultiEPG
 import os
 
 Session = None
@@ -157,8 +157,7 @@ def loadSkinReal(skinPath):
 		loadSkin(skinPath)
 
 def loadPluginSkin(pluginPath):
-		loadSkinReal(pluginPath + "/" + config.skin.primary_skin.value)
-		loadSkinReal(pluginPath + "/skin.xml")
+		loadSkinReal(pluginPath + "skins/skin.xml")
 
 def Plugins(**kwargs):
 	loadPluginSkin(kwargs["path"])
