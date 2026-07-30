@@ -1,5 +1,5 @@
 <skin>
-	<screen name="GraphMultiEPG" position="30,30" size="1220,660" title="Electronic Programm Guide" flags="wfNoBorder" >
+	<screen name="CustomMultiEPG" position="30,30" size="1220,660" title="Electronic Programm Guide" flags="wfNoBorder" >
 		<eLabel position="900,90" size="284,160" zPosition="3" backgroundColor="transparent" />
 		<widget source="session.VideoPicture" render="Pig" position="900,90" size="284,160" zPosition="-5"/>
 		<widget source="global.CurrentTime" render="Label" position="990,20" size="200,50" font="Regular;50" halign="right" transparent="1">
@@ -11,9 +11,6 @@
 		</widget>
 		<widget source="Event" render="Progress" foregroundColor="#109ca81b" position="30,136" size="855,5" transparent="1" borderWidth="1" borderColor="#00ffffff">
 			<convert type="EventTime">Progress</convert>
-		</widget>
-		<widget source="Event" render="Label" position="30,110" size="560,30" font="Regular;22" foregroundColor="#00ffff00" backgroundColor="#10555555" transparent="1">
-			<convert type="EventName">FullDescription</convert>
 		</widget>
 		<widget source="Event" render="Label" position="600,110" size="60,30" font="Regular;22" backgroundColor="#10555555" transparent="1">
 			<convert type="EventTime">StartTime</convert>
@@ -37,13 +34,13 @@
 		<widget name="JumpInterval" position="985,263" size="200,22" zPosition="5" halign="right" font="Regular;18" backgroundColor="#10555555" foregroundColor="#00ffff00" transparent="1"/>
 		<widget name="timeline_text" position="0,263" size="1220,22" selectionDisabled="1" transparent="1" zPosition="5" backgroundColor="#10555555" />
 		<widget name="list" position="30,290" size="1155,300" itemHeight="75" FontSize1="18" FontSize2="21" piconWidth="125" ServiceNameForegroundColor="#00ffffff" ServiceNameBackgroundColor="#102e3192" EntryBorderColor="#00ffffff" EntryBackgroundColor="#102e3192" EntryBackgroundColorSelected="#105c34bd" EntryNowForegroundColorSelected="#00ffffff" EntryNowBackgroundColor="#10389416" EntryNowBackgroundColorSelected="#105c34bd" EntryRecColor="#10ff0000" EntryPreColor="#10ffff00" />
-		<widget name="timeline_now" position="0,285" zPosition="5" size="15,310" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline-now.png" alphatest="on"/>
-		<widget name="timeline0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
-		<widget name="timeline1" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
-		<widget name="timeline2" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
-		<widget name="timeline3" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
-		<widget name="timeline4" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
-		<widget name="timeline5" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
+		<widget name="timeline_now" position="0,285" zPosition="5" size="15,310" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline-now.png" alphatest="on"/>
+		<widget name="timeline0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
+		<widget name="timeline1" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
+		<widget name="timeline2" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
+		<widget name="timeline3" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
+		<widget name="timeline4" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
+		<widget name="timeline5" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
 		<widget name="zoom" position="0,0" size="0,0" zPosition="5" font="Regular;20" backgroundColor="#105c34bd" />
 		<widget name="zoomBack" position="0,0" size="0,0" zPosition="4" font="Regular;20" backgroundColor="#00ffffff" />
 		<widget name="zoomShadow" position="0,0" size="0,0" zPosition="3" font="Regular;20" backgroundColor="#10111111" />		
@@ -51,12 +48,12 @@
 		<widget name="key_green" position="355,615" size="260,25" transparent="1" font="Regular;20" backgroundColor="#10555555" halign="left"/>
 		<widget name="key_yellow" position="650,615" size="260,25" transparent="1" font="Regular;20" backgroundColor="#10555555" halign="left"/>
 		<widget name="key_blue" position="945,615" size="260,25" transparent="1" font="Regular;20" backgroundColor="#10555555" halign="left"/>
-		<ePixmap position="30,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/button_red.png" alphatest="blend"/>
-		<ePixmap position="325,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/button_green.png" alphatest="blend"/>
-		<ePixmap position="620,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/button_yellow.png" alphatest="blend"/>
-		<ePixmap position="915,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/button_blue.png" alphatest="blend"/>
+		<ePixmap position="30,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/button_red.png" alphatest="blend"/>
+		<ePixmap position="325,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/button_green.png" alphatest="blend"/>
+		<ePixmap position="620,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/button_yellow.png" alphatest="blend"/>
+		<ePixmap position="915,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/button_blue.png" alphatest="blend"/>
 	</screen>
-	<screen name="GraphMultiEPG1" position="30,30" size="1220,660" title="Electronic Programm Guide" flags="wfNoBorder" >
+	<screen name="CustomMultiEPG1" position="30,30" size="1220,660" title="Electronic Programm Guide" flags="wfNoBorder" >
 		<eLabel position="900,90" size="284,160" zPosition="3" backgroundColor="transparent" />
 		<widget source="session.VideoPicture" render="Pig" position="900,90" size="284,160" zPosition="-5"/>
 		<widget source="global.CurrentTime" render="Label" position="990,20" size="200,50" font="Regular;50" halign="right" transparent="1">
@@ -94,13 +91,13 @@
 		<widget name="JumpInterval" position="985,263" size="200,22" zPosition="5" halign="right" font="Regular;18" backgroundColor="#10555555" foregroundColor="#00ffff00" transparent="1"/>
 		<widget name="timeline_text" position="0,263" size="1220,22" selectionDisabled="1" transparent="1" zPosition="5" backgroundColor="#10555555" />
 		<widget name="list" position="30,290" size="1155,300" itemHeight="50" FontSize1="18" FontSize2="21" piconWidth="85" ServiceNameForegroundColor="#00ffffff" ServiceNameBackgroundColor="#102e3192" EntryBorderColor="#00ffffff" EntryBackgroundColor="#102e3192" EntryBackgroundColorSelected="#105c34bd" EntryNowForegroundColorSelected="#00ffffff" EntryNowBackgroundColor="#10389416" EntryNowBackgroundColorSelected="#105c34bd" EntryRecColor="#10ff0000" EntryPreColor="#10ffff00" />
-		<widget name="timeline_now" position="0,285" zPosition="5" size="15,310" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline-now.png" alphatest="on"/>
-		<widget name="timeline0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
-		<widget name="timeline1" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
-		<widget name="timeline2" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
-		<widget name="timeline3" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
-		<widget name="timeline4" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
-		<widget name="timeline5" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
+		<widget name="timeline_now" position="0,285" zPosition="5" size="15,310" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline-now.png" alphatest="on"/>
+		<widget name="timeline0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
+		<widget name="timeline1" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
+		<widget name="timeline2" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
+		<widget name="timeline3" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
+		<widget name="timeline4" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
+		<widget name="timeline5" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
 		<widget name="zoom" position="0,0" size="0,0" zPosition="5" font="Regular;20" backgroundColor="#105c34bd" />
 		<widget name="zoomBack" position="0,0" size="0,0" zPosition="4" font="Regular;20" backgroundColor="#00ffffff" />
 		<widget name="zoomShadow" position="0,0" size="0,0" zPosition="3" font="Regular;20" backgroundColor="#10111111" />			
@@ -108,12 +105,12 @@
 		<widget name="key_green" position="355,615" size="260,25" transparent="1" font="Regular;20" backgroundColor="#10555555" halign="left"/>
 		<widget name="key_yellow" position="650,615" size="260,25" transparent="1" font="Regular;20" backgroundColor="#10555555" halign="left"/>
 		<widget name="key_blue" position="945,615" size="260,25" transparent="1" font="Regular;20" backgroundColor="#10555555" halign="left"/>
-		<ePixmap position="30,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/button_red.png" alphatest="blend"/>
-		<ePixmap position="325,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/button_green.png" alphatest="blend"/>
-		<ePixmap position="620,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/button_yellow.png" alphatest="blend"/>
-		<ePixmap position="915,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/button_blue.png" alphatest="blend"/>
+		<ePixmap position="30,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/button_red.png" alphatest="blend"/>
+		<ePixmap position="325,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/button_green.png" alphatest="blend"/>
+		<ePixmap position="620,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/button_yellow.png" alphatest="blend"/>
+		<ePixmap position="915,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/button_blue.png" alphatest="blend"/>
 	</screen>
-	<screen name="GraphMultiEPG2" position="30,30" size="1220,660" title="Electronic Programm Guide" flags="wfNoBorder" >
+	<screen name="CustomMultiEPG2" position="30,30" size="1220,660" title="Electronic Programm Guide" flags="wfNoBorder" >
 		<eLabel position="900,90" size="284,160" zPosition="3" backgroundColor="transparent" />
 		<widget source="session.VideoPicture" render="Pig" position="900,90" size="284,160" zPosition="-5"/>
 		<widget source="global.CurrentTime" render="Label" position="990,20" size="200,50" font="Regular;50" halign="right" transparent="1">
@@ -125,9 +122,6 @@
 		</widget>
 		<widget source="Event" render="Progress" foregroundColor="#109ca81b" position="30,136" size="855,5" transparent="1" borderWidth="1" borderColor="#00ffffff">
 			<convert type="EventTime">Progress</convert>
-		</widget>
-		<widget source="Event" render="Label" position="30,110" size="560,30" font="Regular;22" foregroundColor="#00ffff00" backgroundColor="#10555555" transparent="1">
-			<convert type="EventName">FullDescription</convert>
 		</widget>
 		<widget source="Event" render="Label" position="600,110" size="60,30" font="Regular;22" backgroundColor="#10555555" transparent="1">
 			<convert type="EventTime">StartTime</convert>
@@ -151,13 +145,13 @@
 		<widget name="JumpInterval" position="985,263" size="200,22" zPosition="5" halign="right" font="Regular;18" backgroundColor="#10555555" foregroundColor="#00ffff00" transparent="1"/>
 		<widget name="timeline_text" position="0,263" size="1220,22" selectionDisabled="1" transparent="1" zPosition="5" backgroundColor="#10555555" />
 		<widget name="list" position="30,290" size="1155,300" itemHeight="25" FontSize1="12" FontSize2="20" halign="center" piconWidth="43" ServiceNameForegroundColor="#00ffffff" ServiceNameBackgroundColor="#102e3192" EntryBorderColor="#00ffffff" EntryBackgroundColor="#102e3192" EntryBackgroundColorSelected="#105c34bd" EntryNowForegroundColorSelected="#00ffffff" EntryNowBackgroundColor="#10389416" EntryNowBackgroundColorSelected="#105c34bd" EntryRecColor="#10ff0000" EntryPreColor="#10ffff00" />
-		<widget name="timeline_now" position="0,285" zPosition="5" size="15,310" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline-now.png" alphatest="on"/>
-		<widget name="timeline0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
-		<widget name="timeline1" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
-		<widget name="timeline2" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
-		<widget name="timeline3" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
-		<widget name="timeline4" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
-		<widget name="timeline5" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
+		<widget name="timeline_now" position="0,285" zPosition="5" size="15,310" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline-now.png" alphatest="on"/>
+		<widget name="timeline0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
+		<widget name="timeline1" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
+		<widget name="timeline2" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
+		<widget name="timeline3" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
+		<widget name="timeline4" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
+		<widget name="timeline5" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline.png" position="0,285" size="1,5" zPosition="0" />
 		<widget name="zoom" position="0,0" size="0,0" zPosition="5" font="Regular;20" backgroundColor="#105c34bd" />
 		<widget name="zoomBack" position="0,0" size="0,0" zPosition="4" font="Regular;20" backgroundColor="#00ffffff" />
 		<widget name="zoomShadow" position="0,0" size="0,0" zPosition="3" font="Regular;20" backgroundColor="#10111111" />			
@@ -165,12 +159,12 @@
 		<widget name="key_green" position="355,615" size="260,25" transparent="1" font="Regular;20" backgroundColor="#10555555" halign="left"/>
 		<widget name="key_yellow" position="650,615" size="260,25" transparent="1" font="Regular;20" backgroundColor="#10555555" halign="left"/>
 		<widget name="key_blue" position="945,615" size="260,25" transparent="1" font="Regular;20" backgroundColor="#10555555" halign="left"/>
-		<ePixmap position="30,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/button_red.png" alphatest="blend"/>
-		<ePixmap position="325,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/button_green.png" alphatest="blend"/>
-		<ePixmap position="620,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/button_yellow.png" alphatest="blend"/>
-		<ePixmap position="915,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/button_blue.png" alphatest="blend"/>
+		<ePixmap position="30,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/button_red.png" alphatest="blend"/>
+		<ePixmap position="325,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/button_green.png" alphatest="blend"/>
+		<ePixmap position="620,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/button_yellow.png" alphatest="blend"/>
+		<ePixmap position="915,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/button_blue.png" alphatest="blend"/>
 	</screen>
-	<screen name="GraphMultiEPG3" position="30,30" size="1220,660" title="Electronic Programm Guide" flags="wfNoBorder" >
+	<screen name="CustomMultiEPG3" position="30,30" size="1220,660" title="Electronic Programm Guide" flags="wfNoBorder" >
 		<widget source="global.CurrentTime" render="Label" position="990,20" size="200,50" font="Regular;50" halign="right" transparent="1">
 			<convert type="ClockToText">Default</convert>
 		</widget>
@@ -180,9 +174,6 @@
 		</widget>
 		<widget source="Event" render="Progress" foregroundColor="#109ca81b" position="30,135" size="1155,5" transparent="1" borderWidth="1" borderColor="#00ffffff">
 			<convert type="EventTime">Progress</convert>
-		</widget>
-		<widget source="Event" render="Label" position="30,110" size="560,30" font="Regular;22" foregroundColor="#00ffff00" backgroundColor="#10555555" transparent="1">
-			<convert type="EventName">FullDescription</convert>
 		</widget>
 		<widget source="Event" render="Label" position="900,110" size="60,30" font="Regular;22" backgroundColor="#10555555" transparent="1">
 			<convert type="EventTime">StartTime</convert>
@@ -203,13 +194,13 @@
 		<widget name="JumpInterval" position="985,138" size="200,22" zPosition="5" halign="right" font="Regular;18" backgroundColor="#10555555" foregroundColor="#00ffff00" transparent="1"/>
 		<widget name="timeline_text" position="0,138" size="1220,22" selectionDisabled="1" transparent="1" zPosition="5" backgroundColor="#10555555" />
 		<widget name="list" position="30,165" size="1155,425" itemHeight="25" FontSize1="12" FontSize2="20" halign="center" piconWidth="43" ServiceNameForegroundColor="#00ffffff" ServiceNameBackgroundColor="#102e3192" EntryBorderColor="#00ffffff" EntryBackgroundColor="#102e3192" EntryBackgroundColorSelected="#105c34bd" EntryNowForegroundColorSelected="#00ffffff" EntryNowBackgroundColor="#10389416" EntryNowBackgroundColorSelected="#105c34bd" EntryRecColor="#10ff0000" EntryPreColor="#10ffff00" />
-		<widget name="timeline_now" position="0,160" zPosition="5" size="15,435" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline-now.png" alphatest="on"/>
-		<widget name="timeline0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline.png" position="0,160" size="1,5" zPosition="0" />
-		<widget name="timeline1" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline.png" position="0,160" size="1,5" zPosition="0" />
-		<widget name="timeline2" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline.png" position="0,160" size="1,5" zPosition="0" />
-		<widget name="timeline3" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline.png" position="0,160" size="1,5" zPosition="0" />
-		<widget name="timeline4" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline.png" position="0,160" size="1,5" zPosition="0" />
-		<widget name="timeline5" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/timeline.png" position="0,160" size="1,5" zPosition="0" />
+		<widget name="timeline_now" position="0,160" zPosition="5" size="15,435" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline-now.png" alphatest="on"/>
+		<widget name="timeline0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline.png" position="0,160" size="1,5" zPosition="0" />
+		<widget name="timeline1" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline.png" position="0,160" size="1,5" zPosition="0" />
+		<widget name="timeline2" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline.png" position="0,160" size="1,5" zPosition="0" />
+		<widget name="timeline3" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline.png" position="0,160" size="1,5" zPosition="0" />
+		<widget name="timeline4" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline.png" position="0,160" size="1,5" zPosition="0" />
+		<widget name="timeline5" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/timeline.png" position="0,160" size="1,5" zPosition="0" />
 		<widget name="zoom" position="0,0" size="0,0" zPosition="5" font="Regular;20" backgroundColor="#105c34bd" />
 		<widget name="zoomBack" position="0,0" size="0,0" zPosition="4" font="Regular;20" backgroundColor="#00ffffff" />
 		<widget name="zoomShadow" position="0,0" size="0,0" zPosition="3" font="Regular;20" backgroundColor="#10111111" />	
@@ -217,9 +208,9 @@
 		<widget name="key_green" position="355,615" size="260,25" transparent="1" font="Regular;20" backgroundColor="#10555555" halign="left"/>
 		<widget name="key_yellow" position="650,615" size="260,25" transparent="1" font="Regular;20" backgroundColor="#10555555" halign="left"/>
 		<widget name="key_blue" position="945,615" size="260,25" transparent="1" font="Regular;20" backgroundColor="#10555555" halign="left"/>
-		<ePixmap position="30,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/button_red.png" alphatest="blend"/>
-		<ePixmap position="325,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/button_green.png" alphatest="blend"/>
-		<ePixmap position="620,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/button_yellow.png" alphatest="blend"/>
-		<ePixmap position="915,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/GraphMultiEPG/pic/button_blue.png" alphatest="blend"/>
+		<ePixmap position="30,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/button_red.png" alphatest="blend"/>
+		<ePixmap position="325,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/button_green.png" alphatest="blend"/>
+		<ePixmap position="620,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/button_yellow.png" alphatest="blend"/>
+		<ePixmap position="915,615" size="260,25" zPosition="0" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/CustomMultiEPG/pic/button_blue.png" alphatest="blend"/>
 	</screen>
 </skin>
