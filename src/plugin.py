@@ -1,6 +1,7 @@
 from Plugins.Plugin import PluginDescriptor
 from Screens.ChannelSelection import BouquetSelector, SilentBouquetSelector
 from Screens.InfoBar import InfoBar
+from Screens import MessageBox
 from enigma import eServiceCenter, eServiceReference
 from ServiceReference import ServiceReference
 from Components.config import config
@@ -73,7 +74,10 @@ def openBouquetEPG(bouquet):
 	if len(services):
 		global epg_bouquet
 		epg_bouquet = bouquet
-		dlg_stack.append(Session.openWithCallback(closed, GraphMultiEPG, services, zapToService, changeBouquetCB, bouquetName))
+		try:
+			dlg_stack.append(Session.openWithCallback(closed, CustomMultiEPG, services, zapToService, changeBouquetCB, bouquetName))
+		except:
+			Session.open(MessageBox, (_("Hier liegt ein Fehler vor!")), MessageBox.TYPE_INFO, timeout=3)
 		return True
 	return False
 
@@ -111,7 +115,10 @@ def getBouquetName():
 def openAskBouquet(Session, bouquets, cnt):
 	if cnt > 1: # show bouquet list
 		global bouquetSel
-		bouquetSel = Session.openWithCallback(closed, BouquetSelector, bouquets, openBouquetEPG, enableWrapAround=True)
+		try:
+			bouquetSel = Session.openWithCallback(closed, BouquetSelector, bouquets, openBouquetEPG, enableWrapAround=True)
+		except:
+			Session.open(MessageBox, (_("Hier liegt ein Fehler vor!")), MessageBox.TYPE_INFO, timeout=3)
 		dlg_stack.append(bouquetSel)
 	elif cnt == 1:
 		if not openBouquetEPG(bouquets[0][1]):

@@ -1,15 +1,16 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 
-from Components.Screes import Screens
+from Components.ActionMap import ActionMap
+from Screens import Screen, HelpableScreen
+from skin import lookupScreen
 
 import os
-import skin
 
 pname = _("Graphical Multi EPG")
 pdesc = _("A graphical EPG for all services of an specific bouquet")
-pversion = "1.8-r5"
-pdate = "20200801"
+pversion = "1.0"
+pdate = "20260801"
 
 class CustomMultiEPG(Screen, HelpableScreen):
 	EMPTY = 0
@@ -20,23 +21,18 @@ class CustomMultiEPG(Screen, HelpableScreen):
 	
 	def __init__(self, session, services, zapFunc=None, bouquetChangeCB=None, getbouquetName=None):
 		Screen.__init__(self, session)
-		if not AutoTimerHook.CHECKAUTOTIMER:
-			AutoTimerHook.initAutoTimerGlobals()
 		HelpableScreen.__init__(self)
 
-		if config.misc.graph_mepg_skin.value == "SKIN0":
-			self.skinName = "GraphMultiEPG"
-		
+		self.services = services
+		self.zapFunc = zapFunc
+		self.bouquetChangeCB = bouquetChangeCB
+		self.bouquetName = getbouquetName
+		self["actionMap"] = ActionMap(["SetupActions"],
+			{
+				"cancel" : self.close
+			}, -1)
+
 		self.doAutoZap = False
 		myscreen, path = lookupScreen(self.skinName, 0)
 		for element in myscreen:
-			# Render
-		
-        cur_ref = NavigationInstance.instance.getCurrentlyPlayingServiceReference()
-		if cur_ref.getPath():
-			self.doAutoZap = False
-		
-		now = time()
-		
-        self["key_red"] = Button("")
-		self["key_green"] = Button("")
+			# Rendern
