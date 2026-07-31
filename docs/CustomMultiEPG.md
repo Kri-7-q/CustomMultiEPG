@@ -476,3 +476,6 @@ Komplexität ohne praktischen Nutzen soll vermieden werden.
 
 > **Ein gutes EPG zeigt nicht nur Informationen – es führt den Benutzer schnell und intuitiv zur gewünschten Sendung.**
 
+# Tutorials
+
+https://de.scribd.com/doc/283077847/Dreambox-Enigma2-Plugin-tutorial
