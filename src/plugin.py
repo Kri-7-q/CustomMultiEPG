@@ -6,7 +6,7 @@ from enigma import eServiceCenter, eServiceReference
 from ServiceReference import ServiceReference
 from Components.config import config
 from skin import loadSkin
-import CustomMultiEPG
+from GraphMultiEPG import CustomMultiEPG
 import os
 
 Session = None

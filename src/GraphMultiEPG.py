@@ -2,10 +2,10 @@
 # -*- coding: utf-8 -*-
 
 from Components.ActionMap import ActionMap
-from Screens import Screen, HelpableScreen
+from Screens.Screen import Screen
+from Screens.HelpMenu import HelpableScreen
 from skin import lookupScreen
-
-import os
+from renderer import HeaderRenderer
 
 pname = _("Graphical Multi EPG")
 pdesc = _("A graphical EPG for all services of an specific bouquet")
@@ -33,6 +33,12 @@ class CustomMultiEPG(Screen, HelpableScreen):
 			}, -1)
 
 		self.doAutoZap = False
+		self.skinName = "GraphMultiEPG"
 		myscreen, path = lookupScreen(self.skinName, 0)
-		for element in myscreen:
-			# Rendern
+
+		self.buildHeader()
+	
+	def buildHeader(self):
+		header = HeaderRenderer().asDict()
+		for key in header.keys():
+			self[key] = header[key]
