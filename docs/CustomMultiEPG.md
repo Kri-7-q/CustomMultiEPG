@@ -276,7 +276,9 @@ Plugin registrieren und starten.
 ## CustomMultiEPG.py
 
 Hauptfenster.
-
+Die Python Komponenten sind vorkompiliert.
+Die Quellen sind in:
+/media/build/vti-dorie/build/tmp/work/armv7ahf-vfp-neon-oe-linux-gnueabi/enigma2-python/enigma2-python-vti-15.0.04-20200921-r01r04/git/lib/python/Components/Label.py
 ---
 
 ## epgmodel.py
