@@ -1,2 +1,6 @@
 src.org/
+__pycache__/
+*.pyc
 *.pyo
+*.swp
+.vscode/
